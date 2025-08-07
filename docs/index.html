@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FixMyRoom 🚀</title>
+
+  <!-- PWA Essentials -->
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="img/logo.png" type="image/png" />
+  <meta name="theme-color" content="#1db954" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/dashboard.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #000;
+      color: #fff;
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      max-width: 500px;
+      padding: 30px;
+    }
+
+    .logo {
+      width: 120px;
+      height: auto;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin: 10px 0;
+    }
+
+    .slogan {
+      font-size: 1.2rem;
+      margin: 10px 0 25px;
+      color: #bbb;
+    }
+
+    .btn-main {
+      display: inline-block;
+      background: #28a745;
+      color: #fff;
+      padding: 14px 28px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      border-radius: 12px;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+      transition: all 0.25s ease-in-out;
+      margin-bottom: 20px;
+    }
+    .btn-main:hover {
+      background: #218838;
+      box-shadow: 0 0 14px #28a745;
+      transform: translateY(-2px);
+    }
+
+    .social-links {
+      margin-top: 20px;
+    }
+    .social-links a {
+      display: inline-block;
+      margin: 10px 12px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: bold;
+      color: #fff;
+      font-size: 1rem;
+      transition: all 0.25s ease-in-out;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+    }
+
+    .whatsapp {
+      background: #25d366;
+    }
+    .whatsapp:hover {
+      background: #1db954;
+      box-shadow: 0 0 12px #25d366;
+      transform: translateY(-2px);
+    }
+
+    .facebook {
+      background: #1877f2;
+    }
+    .facebook:hover {
+      background: #0d5adb;
+      box-shadow: 0 0 12px #1877f2;
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="img/logo.png" alt="FixMyRoom Logo" class="logo" />
+    <h1>FixMyRoom 🛠️</h1>
+    <p class="slogan">Book workers & stores near you in real-time 🚀</p>
+    <a href="login.html" class="btn-main">🔑 Login / Signup</a>
+    <div class="social-links">
+      <a href="https://wa.me/9779851151294" target="_blank" class="whatsapp">💬 WhatsApp</a>
+      <a href="https://www.facebook.com/people/ZocialPainter/61578207554465/" target="_blank" class="facebook">📘 Facebook</a>
+    </div>
+  </div>
+
+  <!-- Service Worker Registration -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/service-worker.js')
+        .then(reg => console.log("✅ Service Worker registered"))
+        .catch(err => console.error("❌ SW registration failed", err));
+    }
+  </script>
+</body>
+</html>
